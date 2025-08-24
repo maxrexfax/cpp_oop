@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1756062697 source:/home/max/Coding/CPP/TestHttp/main.cpp
+	<iostream>
+	"Worker.h"
+
+1756062745 /home/max/Coding/CPP/TestHttp/include/Worker.h
+	<iostream>
+
+1756062678 source:/home/max/Coding/CPP/TestHttp/src/Worker.cpp
+	<iostream>
+	"Worker.h"
+
