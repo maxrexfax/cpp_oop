@@ -10,3 +10,35 @@
 	<iostream>
 	"Worker.h"
 
+1756131603 source:/home/max/Coding/CPP/cpp_oop/main.cpp
+	<iostream>
+	<string>
+	<exception>
+	"Worker.h"
+	"FileReader.h"
+	"FileWriter.h"
+
+1756121036 /home/max/Coding/CPP/cpp_oop/include/Worker.h
+	<iostream>
+
+1756121036 source:/home/max/Coding/CPP/cpp_oop/src/Worker.cpp
+	<iostream>
+	"Worker.h"
+
+1756121609 source:/home/max/Coding/CPP/cpp_oop/src/FileHelper.cpp
+	"FileHelper.h"
+
+1756121193 /home/max/Coding/CPP/cpp_oop/include/FileHelper.h
+
+1756122066 /home/max/Coding/CPP/cpp_oop/include/FileReader.h
+	<string>
+
+1756122057 source:/home/max/Coding/CPP/cpp_oop/src/FileReader.cpp
+	"FileReader.h"
+
+1756131863 /home/max/Coding/CPP/cpp_oop/include/FileWriter.h
+	<iostream>
+	<fstream>
+	<exception>
+	<bits/stdc++.h>
+

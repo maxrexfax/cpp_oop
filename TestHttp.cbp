@@ -34,8 +34,14 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="include/FileHelper.h" />
+		<Unit filename="include/FileReader.h" />
+		<Unit filename="include/FileWriter.h" />
 		<Unit filename="include/Worker.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="src/FileHelper.cpp" />
+		<Unit filename="src/FileReader.cpp" />
+		<Unit filename="src/FileWriter.cpp" />
 		<Unit filename="src/Worker.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
